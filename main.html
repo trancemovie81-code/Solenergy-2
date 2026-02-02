@@ -1,0 +1,576 @@
+<p>
+    &lt;!DOCTYPE html&gt;
+</p>
+<p>
+    &lt;html lang="en"&gt;
+</p>
+<p>
+    &lt;head&gt;
+</p>
+<p>
+      &lt;meta charset="UTF-8" /&gt;
+</p>
+<p>
+      &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"/&gt;
+</p>
+<p>
+      &lt;title&gt;Zunro Energy – Solar Solutions in Nizamabad&lt;/title&gt;
+</p>
+<p>
+      &lt;style&gt;
+</p>
+<p>
+        * {
+</p>
+<p>
+          margin: 0;
+</p>
+<p>
+          padding: 0;
+</p>
+<p>
+          box-sizing: border-box;
+</p>
+<p>
+          font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+</p>
+<p>
+        }
+</p>
+<p>
+        body {
+</p>
+<p>
+          background-color: #f9f9f9;
+</p>
+<p>
+          color: #333;
+</p>
+<p>
+        }
+</p>
+<p>
+        header {
+</p>
+<p>
+          background: #2e7d32;
+</p>
+<p>
+          padding: 0;
+</p>
+<p>
+          position: sticky;
+</p>
+<p>
+          top: 0;
+</p>
+<p>
+          z-index: 100;
+</p>
+<p>
+        }
+</p>
+<p>
+        nav {
+</p>
+<p>
+          display: flex;
+</p>
+<p>
+          justify-content: center;
+</p>
+<p>
+          flex-wrap: wrap;
+</p>
+<p>
+        }
+</p>
+<p>
+        nav a {
+</p>
+<p>
+          color: white;
+</p>
+<p>
+          text-decoration: none;
+</p>
+<p>
+          padding: 16px 20px;
+</p>
+<p>
+          display: block;
+</p>
+<p>
+          text-align: center;
+</p>
+<p>
+          font-weight: 600;
+</p>
+<p>
+          transition: background 0.3s;
+</p>
+<p>
+        }
+</p>
+<p>
+        nav a:hover {
+</p>
+<p>
+          background: #1b5e20;
+</p>
+<p>
+        }
+</p>
+<p>
+        .hero {
+</p>
+<p>
+          background: linear-gradient(135deg, #4caf50, #2e7d32);
+</p>
+<p>
+          color: white;
+</p>
+<p>
+          text-align: center;
+</p>
+<p>
+          padding: 60px 20px;
+</p>
+<p>
+        }
+</p>
+<p>
+        .hero h1 {
+</p>
+<p>
+          font-size: 2.5rem;
+</p>
+<p>
+          margin-bottom: 15px;    }
+</p>
+<p>
+        .hero p {
+</p>
+<p>
+          font-size: 1.2rem;
+</p>
+<p>
+          max-width: 800px;
+</p>
+<p>
+          margin: 0 auto 25px;
+</p>
+<p>
+        }
+</p>
+<p>
+        .contact-bar {
+</p>
+<p>
+          background: #fff;
+</p>
+<p>
+          padding: 12px;
+</p>
+<p>
+          text-align: center;
+</p>
+<p>
+          border-bottom: 1px solid #eee;
+</p>
+<p>
+          font-size: 0.95rem;
+</p>
+<p>
+        }
+</p>
+<p>
+        .contact-bar a {
+</p>
+<p>
+          color: #2e7d32;
+</p>
+<p>
+          text-decoration: none;
+</p>
+<p>
+          margin: 0 10px;
+</p>
+<p>
+          font-weight: 600;
+</p>
+<p>
+        }
+</p>
+<p>
+        .contact-bar a:hover {
+</p>
+<p>
+          text-decoration: underline;
+</p>
+<p>
+        }
+</p>
+<p>
+        .content {
+</p>
+<p>
+          max-width: 1000px;
+</p>
+<p>
+          margin: 40px auto;
+</p>
+<p>
+          padding: 0 20px;
+</p>
+<p>
+        }
+</p>
+<p>
+        .section {
+</p>
+<p>
+          margin-bottom: 30px;
+</p>
+<p>
+        }
+</p>
+<p>
+        .address {
+</p>
+<p>
+          background: #e8f5e9;
+</p>
+<p>
+          padding: 20px;
+</p>
+<p>
+          border-radius: 8px;
+</p>
+<p>
+          text-align: center;
+</p>
+<p>
+        }
+</p>
+<p>
+        footer {
+</p>
+<p>
+          background: #333;
+</p>
+<p>
+          color: white;
+</p>
+<p>
+          text-align: center;
+</p>
+<p>
+          padding: 20px;
+</p>
+<p>
+          margin-top: 40px;
+</p>
+<p>
+        }
+</p>
+<p>
+        .social-icons {
+</p>
+<p>
+          margin: 15px 0;
+</p>
+<p>
+        }
+</p>
+<p>
+        .social-icons a {
+</p>
+<p>
+          color: white;
+</p>
+<p>
+          margin: 0 10px;
+</p>
+<p>
+          font-size: 1.3rem;      text-decoration: none;
+</p>
+<p>
+        }
+</p>
+<p>
+        /* WhatsApp Button */
+</p>
+<p>
+        .whatsapp-float {
+</p>
+<p>
+          position: fixed;
+</p>
+<p>
+          width: 60px;
+</p>
+<p>
+          height: 60px;
+</p>
+<p>
+          bottom: 20px;
+</p>
+<p>
+          right: 20px;
+</p>
+<p>
+          background-color: #25D366;
+</p>
+<p>
+          color: white;
+</p>
+<p>
+          border-radius: 50px;
+</p>
+<p>
+          text-align: center;
+</p>
+<p>
+          font-size: 30px;
+</p>
+<p>
+          box-shadow: 2px 2px 10px #888;
+</p>
+<p>
+          z-index: 1000;
+</p>
+<p>
+        }
+</p>
+<p>
+        .whatsapp-float i {
+</p>
+<p>
+          margin-top: 14px;
+</p>
+<p>
+          display: block;
+</p>
+<p>
+        }
+</p>
+<p>
+        @media (max-width: 600px) {
+</p>
+<p>
+          nav a {
+</p>
+<p>
+            padding: 12px 10px;
+</p>
+<p>
+            font-size: 0.9rem;
+</p>
+<p>
+          }
+</p>
+<p>
+          .hero h1 {
+</p>
+<p>
+            font-size: 2rem;
+</p>
+<p>
+          }
+</p>
+<p>
+        }
+</p>
+<p>
+      &lt;/style&gt;
+</p>
+<p>
+    &lt;/head&gt;
+</p>
+<p>
+    &lt;body&gt;
+</p>
+<p>
+      &lt;!-- Contact Bar --&gt;
+</p>
+<p>
+      &lt;div class="contact-bar"&gt;
+</p>
+<p>
+        📞 &lt;a href="tel:9948607810"&gt;9948607810&lt;/a&gt; | 
+</p>
+<p>
+        📞 &lt;a href="tel:8186911000"&gt;8186911000&lt;/a&gt; | 
+</p>
+<p>
+        ✉️ &lt;a href="mailto:lakhan@zunro.com"&gt;lakhan@zunro.com&lt;/a&gt;
+</p>
+<p>
+      &lt;/div&gt;
+</p>
+<p>
+      &lt;!-- Navigation --&gt;
+</p>
+<p>
+      &lt;header&gt;
+</p>
+<p>
+        &lt;nav&gt;
+</p>
+<p>
+          &lt;a href="index.html"&gt;Home&lt;/a&gt;
+</p>
+<p>
+          &lt;a href="services.html"&gt;Services&lt;/a&gt;
+</p>
+<p>
+          &lt;a href="gallery.html"&gt;Gallery&lt;/a&gt;
+</p>
+<p>
+          &lt;a href="career.html"&gt;Career&lt;/a&gt;
+</p>
+<p>
+          &lt;a href="blogs.html"&gt;Blogs&lt;/a&gt;
+</p>
+<p>
+          &lt;a href="contact.html"&gt;Contact Us&lt;/a&gt;    &lt;/nav&gt;
+</p>
+<p>
+      &lt;/header&gt;
+</p>
+<p>
+      &lt;!-- Hero Section --&gt;
+</p>
+<p>
+      &lt;div class="hero"&gt;
+</p>
+<p>
+        &lt;h1&gt;☀️ Zunro Energy&lt;/h1&gt;
+</p>
+<p>
+        &lt;p&gt;Premium Solar Solutions in Nizamabad – Subsidy Up to ₹98,000 | MNRE Approved&lt;/p&gt;
+</p>
+<p>
+        &lt;p&gt;
+</p>
+<p>
+          &lt;a href="tel:9948607810" style="background:#fff;color:#2e7d32;padding:10px 20px;border-radius:5px;text-decoration:none;font-weight:bold;margin:0 10px;"&gt;
+</p>
+<p>
+            ☎️ Call Now
+</p>
+<p>
+          &lt;/a&gt;
+</p>
+<p>
+          &lt;a href="https://wa.me/919948607810" target="_blank" style="background:#25D366;color:white;padding:10px 20px;border-radius:5px;text-decoration:none;font-weight:bold;margin:0 10px;"&gt;
+</p>
+<p>
+            💬 WhatsApp
+</p>
+<p>
+          &lt;/a&gt;
+</p>
+<p>
+        &lt;/p&gt;
+</p>
+<p>
+      &lt;/div&gt;
+</p>
+<p>
+      &lt;!-- Main Content --&gt;
+</p>
+<p>
+      &lt;div class="content"&gt;
+</p>
+<p>
+        &lt;div class="section"&gt;
+</p>
+<p>
+          &lt;h2&gt;Welcome to Zunro Energy&lt;/h2&gt;
+</p>
+<p>
+          &lt;p&gt;
+</p>
+<p>
+            We provide end-to-end solar solutions for homes, farms, and businesses across Nizamabad district — including Medipally, Chandur Mandal, and surrounding villages.
+</p>
+<p>
+          &lt;/p&gt;
+</p>
+<p>
+          &lt;p&gt;
+</p>
+<p>
+            From system design to subsidy application under &lt;strong&gt;PM Surya Ghar Yojana&lt;/strong&gt;, we handle everything with certified expertise.
+</p>
+<p>
+          &lt;/p&gt;
+</p>
+<p>
+        &lt;/div&gt;
+</p>
+<p>
+        &lt;div class="address"&gt;
+</p>
+<p>
+          &lt;strong&gt;📍 Our Office:&lt;/strong&gt;&lt;br/&gt;
+</p>
+<p>
+          Opposite South India Shopping Mall,&lt;br/&gt;
+</p>
+<p>
+          Nizamabad, Telangana – 503001
+</p>
+<p>
+        &lt;/div&gt;
+</p>
+<p>
+      &lt;/div&gt;
+</p>
+<p>
+      &lt;!-- Footer --&gt;
+</p>
+<p>
+      &lt;footer&gt;
+</p>
+<p>
+        &lt;div class="social-icons"&gt;
+</p>
+<p>
+          &lt;a href="https://facebook.com/zunroenergy" target="_blank"&gt;📘&lt;/a&gt;
+</p>
+<p>
+          &lt;a href="https://instagram.com/zunroenergy" target="_blank"&gt;📸&lt;/a&gt;
+</p>
+<p>
+          &lt;a href="https://youtube.com/@zunroenergy" target="_blank"&gt;▶️&lt;/a&gt;
+</p>
+<p>
+        &lt;/div&gt;
+</p>
+<p>
+        &lt;p&gt;&amp;copy; 2026 Zunro Energy. All rights reserved.&lt;/p&gt;
+</p>
+<p>
+        &lt;p&gt;Serving Nizamabad with trusted solar installations since day one.&lt;/p&gt;
+</p>
+<p>
+      &lt;/footer&gt;
+</p>
+<p>
+      &lt;!-- WhatsApp Floating Button --&gt;
+</p>
+<p>
+      &lt;a href="https://wa.me/919948607810" class="whatsapp-float" target="_blank"&gt;
+</p>
+<p>
+        &lt;i&gt;💬&lt;/i&gt;  &lt;/a&gt;
+</p>
+<p>
+    &lt;/body&gt;
+</p>
+<p>
+    &lt;/html&gt;
+</p>

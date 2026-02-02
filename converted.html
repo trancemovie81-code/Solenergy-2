@@ -1,0 +1,1286 @@
+<p>
+    &lt;!DOCTYPE html&gt;
+</p>
+<p>
+    &lt;html lang="en"&gt;
+</p>
+<p>
+    &lt;head&gt;
+</p>
+<p>
+      &lt;meta charset="UTF-8" /&gt;
+</p>
+<p>
+      &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"/&gt;
+</p>
+<p>
+      &lt;title&gt;Contact Us | Zunro Energy – Solar Solutions in Nizamabad&lt;/title&gt;
+</p>
+<p>
+      &lt;style&gt;
+</p>
+<p>
+        * {
+</p>
+<p>
+          margin: 0;
+</p>
+<p>
+          padding: 0;
+</p>
+<p>
+          box-sizing: border-box;
+</p>
+<p>
+          font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+</p>
+<p>
+        }
+</p>
+<p>
+        body {
+</p>
+<p>
+          background-color: #f8f9fa;
+</p>
+<p>
+          color: #333;
+</p>
+<p>
+          line-height: 1.6;
+</p>
+<p>
+        }
+</p>
+<p>
+        .contact-bar {
+</p>
+<p>
+          background: #fff;
+</p>
+<p>
+          padding: 10px;
+</p>
+<p>
+          text-align: center;
+</p>
+<p>
+          border-bottom: 1px solid #eee;
+</p>
+<p>
+          font-size: 0.9rem;
+</p>
+<p>
+          box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+</p>
+<p>
+        }
+</p>
+<p>
+        .contact-bar a {
+</p>
+<p>
+          color: #2e7d32;
+</p>
+<p>
+          text-decoration: none;
+</p>
+<p>
+          margin: 0 8px;
+</p>
+<p>
+          font-weight: 600;
+</p>
+<p>
+        }
+</p>
+<p>
+        .contact-bar a:hover {
+</p>
+<p>
+          text-decoration: underline;
+</p>
+<p>
+        }
+</p>
+<p>
+        header {
+</p>
+<p>
+          background: #2e7d32;
+</p>
+<p>
+          position: sticky;
+</p>
+<p>
+          top: 0;
+</p>
+<p>
+          z-index: 100;
+</p>
+<p>
+          box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+</p>
+<p>
+        }
+</p>
+<p>
+        nav {
+</p>
+<p>
+          display: flex;
+</p>
+<p>
+          justify-content: center;
+</p>
+<p>
+          flex-wrap: wrap;
+</p>
+<p>
+        }
+</p>
+<p>
+        nav a {
+</p>
+<p>
+          color: white;
+</p>
+<p>
+          text-decoration: none;      padding: 16px 20px;
+</p>
+<p>
+          display: block;
+</p>
+<p>
+          text-align: center;
+</p>
+<p>
+          font-weight: 600;
+</p>
+<p>
+          transition: background 0.3s;
+</p>
+<p>
+        }
+</p>
+<p>
+        nav a:hover, nav a.active {
+</p>
+<p>
+          background: #1b5e20;
+</p>
+<p>
+        }
+</p>
+<p>
+        .hero {
+</p>
+<p>
+          background: linear-gradient(135deg, #1b5e20, #0d4c1a);
+</p>
+<p>
+          color: white;
+</p>
+<p>
+          text-align: center;
+</p>
+<p>
+          padding: 50px 20px;
+</p>
+<p>
+          margin-bottom: 30px;
+</p>
+<p>
+        }
+</p>
+<p>
+        .hero h1 {
+</p>
+<p>
+          font-size: 2.3rem;
+</p>
+<p>
+          margin-bottom: 15px;
+</p>
+<p>
+        }
+</p>
+<p>
+        .hero p {
+</p>
+<p>
+          font-size: 1.2rem;
+</p>
+<p>
+          max-width: 800px;
+</p>
+<p>
+          margin: 0 auto;
+</p>
+<p>
+          opacity: 0.95;
+</p>
+<p>
+        }
+</p>
+<p>
+        .container {
+</p>
+<p>
+          max-width: 1200px;
+</p>
+<p>
+          margin: 0 auto;
+</p>
+<p>
+          padding: 0 20px 40px;
+</p>
+<p>
+        }
+</p>
+<p>
+        .contact-grid {
+</p>
+<p>
+          display: grid;
+</p>
+<p>
+          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+</p>
+<p>
+          gap: 30px;
+</p>
+<p>
+          margin: 30px 0;
+</p>
+<p>
+        }
+</p>
+<p>
+        .contact-card, .map-card {
+</p>
+<p>
+          background: white;
+</p>
+<p>
+          border-radius: 12px;
+</p>
+<p>
+          padding: 30px;
+</p>
+<p>
+          box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+</p>
+<p>
+        }
+</p>
+<p>
+        .contact-item {
+</p>
+<p>
+          display: flex;
+</p>
+<p>
+          margin-bottom: 25px;
+</p>
+<p>
+          align-items: flex-start;
+</p>
+<p>
+        }
+</p>
+<p>
+        .contact-item span {
+</p>
+<p>
+          font-size: 1.8rem;      margin-right: 15px;
+</p>
+<p>
+          min-width: 35px;
+</p>
+<p>
+          color: #2e7d32;
+</p>
+<p>
+        }
+</p>
+<p>
+        .contact-item div h3 {
+</p>
+<p>
+          font-size: 1.3rem;
+</p>
+<p>
+          margin-bottom: 8px;
+</p>
+<p>
+          color: #1b5e20;
+</p>
+<p>
+        }
+</p>
+<p>
+        .contact-item a {
+</p>
+<p>
+          color: #2e7d32;
+</p>
+<p>
+          text-decoration: none;
+</p>
+<p>
+          font-weight: 600;
+</p>
+<p>
+          font-size: 1.1rem;
+</p>
+<p>
+          display: block;
+</p>
+<p>
+          margin: 4px 0;
+</p>
+<p>
+          transition: opacity 0.2s;
+</p>
+<p>
+        }
+</p>
+<p>
+        .contact-item a:hover {
+</p>
+<p>
+          opacity: 0.85;
+</p>
+<p>
+          text-decoration: underline;
+</p>
+<p>
+        }
+</p>
+<p>
+        .contact-item p {
+</p>
+<p>
+          margin-top: 5px;
+</p>
+<p>
+          color: #555;
+</p>
+<p>
+          line-height: 1.5;
+</p>
+<p>
+        }
+</p>
+<p>
+        .social-links {
+</p>
+<p>
+          display: flex;
+</p>
+<p>
+          gap: 15px;
+</p>
+<p>
+          margin-top: 10px;
+</p>
+<p>
+          flex-wrap: wrap;
+</p>
+<p>
+        }
+</p>
+<p>
+        .social-links a {
+</p>
+<p>
+          display: inline-flex;
+</p>
+<p>
+          align-items: center;
+</p>
+<p>
+          background: #e8f5e9;
+</p>
+<p>
+          color: #2e7d32;
+</p>
+<p>
+          padding: 8px 15px;
+</p>
+<p>
+          border-radius: 30px;
+</p>
+<p>
+          text-decoration: none;
+</p>
+<p>
+          font-weight: 500;
+</p>
+<p>
+          transition: all 0.3s;
+</p>
+<p>
+        }
+</p>
+<p>
+        .social-links a:hover {
+</p>
+<p>
+          background: #2e7d32;
+</p>
+<p>
+          color: white;
+</p>
+<p>
+          transform: translateY(-2px);
+</p>
+<p>
+        }
+</p>
+<p>
+        .map-container {      width: 100%;
+</p>
+<p>
+          height: 380px;
+</p>
+<p>
+          border-radius: 10px;
+</p>
+<p>
+          overflow: hidden;
+</p>
+<p>
+          box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+</p>
+<p>
+          margin: 15px 0;
+</p>
+<p>
+          border: 1px solid #eee;
+</p>
+<p>
+        }
+</p>
+<p>
+        .map-container iframe {
+</p>
+<p>
+          width: 100%;
+</p>
+<p>
+          height: 100%;
+</p>
+<p>
+          border: 0;
+</p>
+<p>
+        }
+</p>
+<p>
+        .map-note {
+</p>
+<p>
+          background: #e3f2fd;
+</p>
+<p>
+          padding: 12px;
+</p>
+<p>
+          border-radius: 8px;
+</p>
+<p>
+          margin-top: 15px;
+</p>
+<p>
+          font-size: 0.95rem;
+</p>
+<p>
+          color: #1565c0;
+</p>
+<p>
+        }
+</p>
+<p>
+        .quick-contact {
+</p>
+<p>
+          background: linear-gradient(135deg, #2e7d32, #1b5e20);
+</p>
+<p>
+          color: white;
+</p>
+<p>
+          text-align: center;
+</p>
+<p>
+          padding: 35px;
+</p>
+<p>
+          border-radius: 15px;
+</p>
+<p>
+          margin: 35px 0;
+</p>
+<p>
+          box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+</p>
+<p>
+        }
+</p>
+<p>
+        .quick-contact h2 {
+</p>
+<p>
+          font-size: 1.9rem;
+</p>
+<p>
+          margin-bottom: 15px;
+</p>
+<p>
+        }
+</p>
+<p>
+        .quick-contact p {
+</p>
+<p>
+          font-size: 1.2rem;
+</p>
+<p>
+          max-width: 700px;
+</p>
+<p>
+          margin: 0 auto 25px;
+</p>
+<p>
+          opacity: 0.95;
+</p>
+<p>
+        }
+</p>
+<p>
+        .quick-buttons {
+</p>
+<p>
+          display: flex;
+</p>
+<p>
+          justify-content: center;
+</p>
+<p>
+          flex-wrap: wrap;
+</p>
+<p>
+          gap: 18px;
+</p>
+<p>
+          margin-top: 15px;
+</p>
+<p>
+        }
+</p>
+<p>
+        .btn {
+</p>
+<p>
+          display: inline-flex;
+</p>
+<p>
+          align-items: center;      gap: 8px;
+</p>
+<p>
+          background: white;
+</p>
+<p>
+          color: #2e7d32;
+</p>
+<p>
+          padding: 14px 35px;
+</p>
+<p>
+          border-radius: 50px;
+</p>
+<p>
+          text-decoration: none;
+</p>
+<p>
+          font-weight: bold;
+</p>
+<p>
+          font-size: 1.15rem;
+</p>
+<p>
+          transition: all 0.3s;
+</p>
+<p>
+          box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+</p>
+<p>
+          border: 2px solid white;
+</p>
+<p>
+        }
+</p>
+<p>
+        .btn:hover {
+</p>
+<p>
+          transform: translateY(-3px);
+</p>
+<p>
+          box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+</p>
+<p>
+        }
+</p>
+<p>
+        .btn-whatsapp {
+</p>
+<p>
+          background: #25D366;
+</p>
+<p>
+          color: white;
+</p>
+<p>
+          border-color: #128C7E;
+</p>
+<p>
+        }
+</p>
+<p>
+        .btn-whatsapp:hover {
+</p>
+<p>
+          background: #128C7E;
+</p>
+<p>
+          color: white;
+</p>
+<p>
+        }
+</p>
+<p>
+        .office-highlight {
+</p>
+<p>
+          background: #e8f5e9;
+</p>
+<p>
+          border-left: 4px solid #2e7d32;
+</p>
+<p>
+          padding: 20px;
+</p>
+<p>
+          border-radius: 0 10px 10px 0;
+</p>
+<p>
+          margin: 25px 0;
+</p>
+<p>
+          text-align: center;
+</p>
+<p>
+          font-weight: 500;
+</p>
+<p>
+          font-size: 1.1rem;
+</p>
+<p>
+        }
+</p>
+<p>
+        footer {
+</p>
+<p>
+          background: #333;
+</p>
+<p>
+          color: white;
+</p>
+<p>
+          text-align: center;
+</p>
+<p>
+          padding: 25px 20px;
+</p>
+<p>
+          margin-top: 20px;
+</p>
+<p>
+        }
+</p>
+<p>
+        .social-icons {
+</p>
+<p>
+          margin: 15px 0;
+</p>
+<p>
+        }
+</p>
+<p>
+        .social-icons a {
+</p>
+<p>
+          color: white;
+</p>
+<p>
+          margin: 0 12px;
+</p>
+<p>
+          font-size: 1.5rem;
+</p>
+<p>
+          text-decoration: none;    }
+</p>
+<p>
+        .whatsapp-float {
+</p>
+<p>
+          position: fixed;
+</p>
+<p>
+          width: 65px;
+</p>
+<p>
+          height: 65px;
+</p>
+<p>
+          bottom: 25px;
+</p>
+<p>
+          right: 25px;
+</p>
+<p>
+          background-color: #25D366;
+</p>
+<p>
+          color: white;
+</p>
+<p>
+          border-radius: 50px;
+</p>
+<p>
+          display: flex;
+</p>
+<p>
+          align-items: center;
+</p>
+<p>
+          justify-content: center;
+</p>
+<p>
+          font-size: 28px;
+</p>
+<p>
+          box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+</p>
+<p>
+          z-index: 1000;
+</p>
+<p>
+          text-decoration: none;
+</p>
+<p>
+          animation: pulse 2s infinite;
+</p>
+<p>
+        }
+</p>
+<p>
+        @keyframes pulse {
+</p>
+<p>
+          0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+</p>
+<p>
+          70% { box-shadow: 0 0 0 12px rgba(37, 211, 102, 0); }
+</p>
+<p>
+          100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+</p>
+<p>
+        }
+</p>
+<p>
+        @media (max-width: 768px) {
+</p>
+<p>
+          .contact-grid {
+</p>
+<p>
+            grid-template-columns: 1fr;
+</p>
+<p>
+          }
+</p>
+<p>
+          nav a {
+</p>
+<p>
+            padding: 12px 8px;
+</p>
+<p>
+            font-size: 0.95rem;
+</p>
+<p>
+          }
+</p>
+<p>
+          .hero h1 {
+</p>
+<p>
+            font-size: 1.9rem;
+</p>
+<p>
+          }
+</p>
+<p>
+          .quick-buttons {
+</p>
+<p>
+            flex-direction: column;
+</p>
+<p>
+            align-items: center;
+</p>
+<p>
+          }
+</p>
+<p>
+          .btn {
+</p>
+<p>
+            width: 90%;
+</p>
+<p>
+            justify-content: center;
+</p>
+<p>
+          }
+</p>
+<p>
+          .map-container {
+</p>
+<p>
+            height: 300px;
+</p>
+<p>
+          }
+</p>
+<p>
+        }
+</p>
+<p>
+      &lt;/style&gt;
+</p>
+<p>
+    &lt;/head&gt;
+</p>
+<p>
+    &lt;body&gt;
+</p>
+<p>
+      &lt;!-- Contact Bar --&gt;
+</p>
+<p>
+      &lt;div class="contact-bar"&gt;
+</p>
+<p>
+        📞 &lt;a href="tel:9948607810"&gt;9948607810&lt;/a&gt; | 
+</p>
+<p>
+        📞 &lt;a href="tel:8186911000"&gt;8186911000&lt;/a&gt; | 
+</p>
+<p>
+        ✉️ &lt;a href="mailto:lakhan@zunro.com"&gt;lakhan@zunro.com&lt;/a&gt;
+</p>
+<p>
+      &lt;/div&gt;
+</p>
+<p>
+      &lt;!-- Navigation --&gt;
+</p>
+<p>
+      &lt;header&gt;
+</p>
+<p>
+        &lt;nav&gt;
+</p>
+<p>
+          &lt;a href="index.html"&gt;Home&lt;/a&gt;
+</p>
+<p>
+          &lt;a href="services.html"&gt;Services&lt;/a&gt;
+</p>
+<p>
+          &lt;a href="gallery.html"&gt;Gallery&lt;/a&gt;
+</p>
+<p>
+          &lt;a href="career.html"&gt;Career&lt;/a&gt;
+</p>
+<p>
+          &lt;a href="blogs.html"&gt;Blogs&lt;/a&gt;
+</p>
+<p>
+          &lt;a href="contact.html" class="active"&gt;Contact Us&lt;/a&gt;
+</p>
+<p>
+        &lt;/nav&gt;
+</p>
+<p>
+      &lt;/header&gt;
+</p>
+<p>
+      &lt;!-- Hero Section --&gt;
+</p>
+<p>
+      &lt;div class="hero"&gt;
+</p>
+<p>
+        &lt;h1&gt;📞 Get in Touch&lt;/h1&gt;
+</p>
+<p>
+        &lt;p&gt;Visit our office near South India Shopping Mall or contact us directly for a free solar consultation&lt;/p&gt;
+</p>
+<p>
+      &lt;/div&gt;
+</p>
+<p>
+      &lt;div class="container"&gt;
+</p>
+<p>
+        &lt;div class="contact-grid"&gt;
+</p>
+<p>
+          &lt;!-- Contact Details Card --&gt;
+</p>
+<p>
+          &lt;div class="contact-card"&gt;
+</p>
+<p>
+            &lt;h2 style="color:#2e7d32; margin-bottom:25px; text-align:center"&gt;Contact Information&lt;/h2&gt;
+</p>
+<p>
+</p>
+<p>
+            &lt;div class="contact-item"&gt;
+</p>
+<p>
+              &lt;span&gt;📱&lt;/span&gt;
+</p>
+<p>
+              &lt;div&gt;
+</p>
+<p>
+                &lt;h3&gt;Call Us Directly&lt;/h3&gt;
+</p>
+<p>
+                &lt;a href="tel:9948607810"&gt;✆ 9948607810&lt;/a&gt;
+</p>
+<p>
+                &lt;a href="tel:8186911000"&gt;✆ 8186911000&lt;/a&gt;
+</p>
+<p>
+                &lt;p style="margin-top:8px; color:#555"&gt;Available 8 AM - 8 PM, 7 days a week&lt;/p&gt;
+</p>
+<p>
+              &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+            &lt;div class="contact-item"&gt;
+</p>
+<p>
+              &lt;span&gt;✉️&lt;/span&gt;
+</p>
+<p>
+              &lt;div&gt;
+</p>
+<p>
+                &lt;h3&gt;Email&lt;/h3&gt;
+</p>
+<p>
+                &lt;a href="mailto:lakhan@zunro.com"&gt;lakhan@zunro.com&lt;/a&gt;
+</p>
+<p>
+                &lt;p style="margin-top:8px; color:#555"&gt;We respond within 2 hours during business hours&lt;/p&gt;
+</p>
+<p>
+              &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;        
+</p>
+<p>
+            &lt;div class="contact-item"&gt;
+</p>
+<p>
+              &lt;span&gt;📍&lt;/span&gt;
+</p>
+<p>
+              &lt;div&gt;
+</p>
+<p>
+                &lt;h3&gt;Office Address&lt;/h3&gt;
+</p>
+<p>
+                &lt;p style="font-weight:600; font-size:1.1rem; line-height:1.6"&gt;
+</p>
+<p>
+                  Opposite South India Shopping Mall,&lt;br&gt;
+</p>
+<p>
+                  Nizamabad, Telangana – 503001
+</p>
+<p>
+                &lt;/p&gt;
+</p>
+<p>
+                &lt;a href="https://www.google.com/maps/dir//South+India+Shopping+Mall,+Nizamabad,+Telangana" 
+</p>
+<p>
+                   target="_blank" 
+</p>
+<p>
+                   style="display:inline-block; margin-top:8px; color:#2e7d32; text-decoration:underline; font-weight:500"&gt;
+</p>
+<p>
+                  🗺️ Get Directions on Google Maps
+</p>
+<p>
+                &lt;/a&gt;
+</p>
+<p>
+              &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+            &lt;div class="contact-item"&gt;
+</p>
+<p>
+              &lt;span&gt;💬&lt;/span&gt;
+</p>
+<p>
+              &lt;div&gt;
+</p>
+<p>
+                &lt;h3&gt;Connect With Us&lt;/h3&gt;
+</p>
+<p>
+                &lt;div class="social-links"&gt;
+</p>
+<p>
+                  &lt;a href="https://facebook.com/zunroenergy" target="_blank"&gt;📘 Facebook&lt;/a&gt;
+</p>
+<p>
+                  &lt;a href="https://instagram.com/zunroenergy" target="_blank"&gt;📸 Instagram&lt;/a&gt;
+</p>
+<p>
+                  &lt;a href="https://youtube.com/@zunroenergy" target="_blank"&gt;▶️ YouTube&lt;/a&gt;
+</p>
+<p>
+                &lt;/div&gt;
+</p>
+<p>
+              &lt;/div&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+          &lt;/div&gt;
+</p>
+<p>
+</p>
+<p>
+          &lt;!-- Map Card --&gt;
+</p>
+<p>
+          &lt;div class="map-card"&gt;
+</p>
+<p>
+            &lt;h2 style="color:#2e7d32; margin-bottom:20px; text-align:center"&gt;Our Location&lt;/h2&gt;
+</p>
+<p>
+            &lt;div class="map-container"&gt;
+</p>
+<p>
+              &lt;!-- OpenStreetMap embed (no API key required) --&gt;
+</p>
+<p>
+              &lt;iframe 
+</p>
+<p>
+                src="https://www.openstreetmap.org/export/embed.html?bbox=78.0822%2C18.6637%2C78.1022%2C18.6837&amp;layer=mapnik&amp;marker=18.6737%2C78.0922" 
+</p>
+<p>
+                style="border:1px solid #ccc"&gt;
+</p>
+<p>
+              &lt;/iframe&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+            &lt;div class="map-note"&gt;
+</p>
+<p>
+              📍 &lt;strong&gt;Exact Location:&lt;/strong&gt; Opposite South India Shopping Mall, Nizamabad&lt;br&gt;
+</p>
+<p>
+              &lt;small&gt;(Look for the Zunro Energy signboard near the main entrance)&lt;/small&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+            &lt;div style="text-align:center; margin-top:15px"&gt;
+</p>
+<p>
+              &lt;a href="https://www.google.com/maps/dir//18.6737,78.0922" 
+</p>
+<p>
+                 target="_blank" 
+</p>
+<p>
+                 class="btn" 
+</p>
+<p>
+                 style="background:#e8f5e9; color:#2e7d32; padding:10px 25px; font-size:1rem; margin:0"&gt;
+</p>
+<p>
+                🗺️ Open in Google Maps for Navigation          &lt;/a&gt;
+</p>
+<p>
+            &lt;/div&gt;
+</p>
+<p>
+          &lt;/div&gt;
+</p>
+<p>
+        &lt;/div&gt;
+</p>
+<p>
+        &lt;div class="office-highlight"&gt;
+</p>
+<p>
+          🌞 &lt;strong&gt;Walk-in Hours:&lt;/strong&gt; Monday-Sunday, 9:00 AM - 7:00 PM | 
+</p>
+<p>
+          Free parking available behind the mall
+</p>
+<p>
+        &lt;/div&gt;
+</p>
+<p>
+        &lt;div class="quick-contact"&gt;
+</p>
+<p>
+          &lt;h2&gt;Need Immediate Assistance?&lt;/h2&gt;
+</p>
+<p>
+          &lt;p&gt;Click below to call or WhatsApp our solar consultant directly&lt;/p&gt;
+</p>
+<p>
+          &lt;div class="quick-buttons"&gt;
+</p>
+<p>
+            &lt;a href="tel:9948607810" class="btn"&gt;
+</p>
+<p>
+              &lt;span&gt;☎️&lt;/span&gt; Call 9948607810
+</p>
+<p>
+            &lt;/a&gt;
+</p>
+<p>
+            &lt;a href="https://wa.me/919948607810" class="btn btn-whatsapp" target="_blank"&gt;
+</p>
+<p>
+              &lt;span&gt;💬&lt;/span&gt; WhatsApp Now
+</p>
+<p>
+            &lt;/a&gt;
+</p>
+<p>
+          &lt;/div&gt;
+</p>
+<p>
+          &lt;p style="margin-top:20px; opacity:0.9; font-size:1.05rem"&gt;
+</p>
+<p>
+            "Sir/Ma'am, I saw your website. I need solar for my home in [Your Area]. Can you share a quote?"
+</p>
+<p>
+          &lt;/p&gt;
+</p>
+<p>
+        &lt;/div&gt;
+</p>
+<p>
+      &lt;/div&gt;
+</p>
+<p>
+      &lt;!-- Footer --&gt;
+</p>
+<p>
+      &lt;footer&gt;
+</p>
+<p>
+        &lt;div class="social-icons"&gt;
+</p>
+<p>
+          &lt;a href="https://facebook.com/zunroenergy" target="_blank" aria-label="Facebook"&gt;📘&lt;/a&gt;
+</p>
+<p>
+          &lt;a href="https://instagram.com/zunroenergy" target="_blank" aria-label="Instagram"&gt;📸&lt;/a&gt;
+</p>
+<p>
+          &lt;a href="https://youtube.com/@zunroenergy" target="_blank" aria-label="YouTube"&gt;▶️&lt;/a&gt;
+</p>
+<p>
+        &lt;/div&gt;
+</p>
+<p>
+        &lt;p&gt;&amp;copy; 2026 Zunro Energy. All rights reserved.&lt;/p&gt;
+</p>
+<p>
+        &lt;p&gt;Serving Nizamabad district with certified solar solutions since day one&lt;/p&gt;
+</p>
+<p>
+        &lt;p style="margin-top:8px;font-size:0.9rem"&gt;📧 lakhan@zunro.com | 📞 9948607810 / 8186911000&lt;/p&gt;
+</p>
+<p>
+      &lt;/footer&gt;
+</p>
+<p>
+      &lt;!-- WhatsApp Floating Button (Pulsing Animation) --&gt;
+</p>
+<p>
+      &lt;a href="https://wa.me/919948607810" class="whatsapp-float" target="_blank" aria-label="WhatsApp Chat"&gt;
+</p>
+<p>
+        💬
+</p>
+<p>
+      &lt;/a&gt;
+</p>
+<p>
+    &lt;/body&gt;
+</p>
+<p>
+    &lt;/html&gt;
+</p>
